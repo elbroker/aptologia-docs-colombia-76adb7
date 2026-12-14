@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (880 estudios)
+# Estudios de vivienda: Colombia — Aptología (881 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -801,6 +801,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Mar Grosso, Laguna (Brasil): precio mediano R$ 878.312 (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-76adb7.readthedocs.io/es/latest/indice-precios-venta-mar-grosso-laguna-brasil) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-mar-grosso-laguna-brasil>
 - [Venta en Maraponga, Fortaleza (Brasil): precio mediano R$ 530.000 y R$ 4.529 por m² (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-76adb7.readthedocs.io/es/latest/indice-precios-venta-maraponga-fortaleza-brasil) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-maraponga-fortaleza-brasil>
 - [Venta en Medellín (Colombia) vs Palhoça (Brasil): Medellín (Colombia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-76adb7.readthedocs.io/es/latest/comparar-venta-medellin-co-vs-palhoca-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-medellin-co-vs-palhoca-br>
+- [Venta en Medellín (Colombia) vs Pelotas (Brasil): Medellín (Colombia) es 2,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-76adb7.readthedocs.io/es/latest/comparar-venta-medellin-co-vs-pelotas-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-medellin-co-vs-pelotas-br>
 - [Venta en Medellín (Colombia) vs Perpignan (Francia): Medellín (Colombia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-76adb7.readthedocs.io/es/latest/comparar-venta-medellin-co-vs-perpignan-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-medellin-co-vs-perpignan-fr>
 - [Venta en Medellín (Colombia) vs Quilpué (Chile): Medellín (Colombia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-76adb7.readthedocs.io/es/latest/comparar-venta-medellin-co-vs-quilpue-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-medellin-co-vs-quilpue-cl>
 - [Venta en Medellín (Colombia) vs San Lorenzo (Paraguay): Medellín (Colombia) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-76adb7.readthedocs.io/es/latest/comparar-venta-medellin-co-vs-san-lorenzo-py) — estudio: <https://www.aptologia.com/estudios/comparar-venta-medellin-co-vs-san-lorenzo-py>
