@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (813 estudios)
+# Estudios de vivienda: Colombia — Aptología (814 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -695,6 +695,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Cabo Frio (Brasil): precio mediano R$ 765.000 y R$ 6.600 por m² (diciembre de 2026)](indice-precios-venta-cabo-frio-brasil.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-cabo-frio-brasil>
 - [Venta en Cachoeirinha, Belo Horizonte (Brasil): precio mediano R$ 650.000 y R$ 3.333 por m² (diciembre de 2026)](indice-precios-venta-cachoeirinha-belo-horizonte-brasil.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-cachoeirinha-belo-horizonte-brasil>
 - [Venta en Caiçaras, Belo Horizonte (Brasil) por tamaño: el m² cuesta R$ 6.462 en 40 a 69 m² y R$ 3.701 en 150 m² o más (diciembre de 2026)](precio-por-tamano-venta-caicaras-belo-horizonte-brasil.md) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-venta-caicaras-belo-horizonte-brasil>
+- [Venta en Cali (Colombia) vs Prince George (Canadá): Prince George (Canadá) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-cali-co-vs-prince-george-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cali-co-vs-prince-george-ca>
 - [Venta en Cambuci, São Paulo (Brasil): precio mediano R$ 650.000 y R$ 7.847 por m² (diciembre de 2026)](indice-precios-venta-cambuci-sao-paulo-brasil.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-cambuci-sao-paulo-brasil>
 - [Venta en Campinas (Brasil) por tamaño: el m² cuesta R$ 6.569 en 40 a 69 m² y R$ 4.619 en 150 m² o más (diciembre de 2026)](precio-por-tamano-venta-campinas-brasil.md) — estudio: <https://www.aptologia.com/estudios/precio-por-tamano-venta-campinas-brasil>
 - [Venta en Campo Belo, São Paulo (Brasil) por número de habitaciones: de R$ 610.000 (estudio o 1 habitación) a R$ 3.350.000 (4 o más habitaciones) (diciembre de 2](precio-por-habitaciones-venta-campo-belo-sao-paulo-brasil.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-campo-belo-sao-paulo-brasil>
