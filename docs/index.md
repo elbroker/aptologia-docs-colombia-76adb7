@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (1491 estudios)
+# Estudios de vivienda: Colombia — Aptología (1492 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -885,6 +885,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bogotá (Colombia) vs New Westminster (Canadá): New Westminster (Canadá) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-new-westminster-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-new-westminster-ca>
 - [Venta en Bogotá (Colombia) vs Novo Hamburgo (Brasil): Bogotá (Colombia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-novo-hamburgo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-novo-hamburgo-br>
 - [Venta en Bogotá (Colombia) vs Nîmes (Francia): Nîmes (Francia) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-nimes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-nimes-fr>
+- [Venta en Bogotá (Colombia) vs Pergamino (Argentina): Bogotá (Colombia) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-pergamino-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-pergamino-ar>
 - [Venta en Bogotá (Colombia) vs Posadas (Argentina): Bogotá (Colombia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-posadas-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-posadas-ar>
 - [Venta en Bogotá (Colombia) vs Tigre (Argentina): Tigre (Argentina) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-tigre-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-tigre-ar>
 - [Venta en Bogotá (Colombia) vs Troyes (Francia): Bogotá (Colombia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-bogota-co-vs-troyes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bogota-co-vs-troyes-fr>
