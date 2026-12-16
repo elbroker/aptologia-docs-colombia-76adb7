@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (1492 estudios)
+# Estudios de vivienda: Colombia — Aptología (1493 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1010,6 +1010,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Chía (Colombia) vs Puchuncaví (Chile): Puchuncaví (Chile) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-puchuncavi-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-puchuncavi-cl>
 - [Venta en Chía (Colombia) vs Rouen (Francia): Chía (Colombia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-rouen-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-rouen-fr>
 - [Venta en Chía (Colombia) vs Saint-Herblain (Francia): Saint-Herblain (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-saint-herblain-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-saint-herblain-fr>
+- [Venta en Chía (Colombia) vs Saint-Maur-des-Fossés (Francia): Saint-Maur-des-Fossés (Francia) es 3,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-saint-maur-des-fosses-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-saint-maur-des-fosses-fr>
 - [Venta en Chía (Colombia) vs Saint-Raphaël (Francia): Saint-Raphaël (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-saint-raphael-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-saint-raphael-fr>
 - [Venta en Chía (Colombia) vs San Fernando (Argentina): Chía (Colombia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-san-fernando-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-san-fernando-ar>
 - [Venta en Chía (Colombia) vs Santa María (Argentina): Chía (Colombia) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-santa-maria-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-santa-maria-ar>
